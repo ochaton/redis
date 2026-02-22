@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LuaLS/LLS-Addons/main/schemas/addon_config.schema.json",
+  "words": [
+    "redis%.call",
+    "redis%.pcall",
+    "redis%.log",
+    "redis%.status_reply",
+    "redis%.error_reply",
+    "redis%.sha1hex",
+    "redis%.setresp",
+    "redis%.set_repl",
+    "redis%.register_function"
+  ],
+  "settings": {
+    "Lua.runtime.version": "Lua 5.1"
+  }
+}
